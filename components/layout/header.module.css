@@ -1,20 +1,35 @@
 .header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
   z-index: 1000;
   width: 100%;
   font-family: var(--font-header), var(--font-roboto), sans-serif;
-  background-color: var(--background);
-  border-bottom: 1px solid var(--border);
-  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  background-color: transparent;
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    backdrop-filter 0.3s ease,
+    -webkit-backdrop-filter 0.3s ease;
 }
 
 .headerScrolled {
-  background-color: rgba(5, 5, 5, 0.88);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background-color: rgba(5, 5, 5, 0.48);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border-bottom-color: rgba(231, 227, 225, 0.14);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.38);
+}
+
+.headerMenuOpen {
+  background-color: rgba(5, 5, 5, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom-color: var(--border);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
 }
 
 .container {
@@ -74,7 +89,8 @@
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: var(--secondary);
+  color: rgba(231, 227, 225, 0.85);
+  text-shadow: 0 1px 8px rgba(5, 5, 5, 0.5);
   transition: color 0.2s ease;
 }
 
@@ -158,8 +174,10 @@
   height: 44px;
   padding: 0;
   border-radius: 8px;
-  background-color: var(--card);
-  border: 1px solid var(--border);
+  background-color: rgba(36, 35, 35, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(231, 227, 225, 0.18);
   color: var(--foreground);
   cursor: pointer;
   transition: border-color 0.2s ease, background-color 0.2s ease;

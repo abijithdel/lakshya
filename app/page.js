@@ -1,9 +1,10 @@
-import React from 'react'
+import Hero from "@/components/home/Hero";
+import styles from "./page.module.css";
 
-export default function page() {
+export default function HomePage() {
   return (
-    <div>
-      
-    </div>
-  )
+    <main className={styles.page}>
+      <Hero />
+    </main>
+  );
 }

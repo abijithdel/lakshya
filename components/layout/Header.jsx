@@ -132,7 +132,11 @@ export default function Header() {
   }, [isMenuOpen]);
 
   return (
-    <header className={`${styles.header} ${isScrolled ? styles.headerScrolled : ""}`}>
+    <header
+      className={`${styles.header} ${isScrolled ? styles.headerScrolled : ""} ${
+        isMenuOpen ? styles.headerMenuOpen : ""
+      }`}
+    >
       <div className={styles.container}>
         <Link
           href="/"
