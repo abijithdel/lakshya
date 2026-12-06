@@ -14,7 +14,6 @@
   align-items: center;
   overflow: hidden;
   background-color: var(--background);
-  border-bottom: 1px solid var(--border);
 }
 
 .heroMedia {
@@ -33,20 +32,18 @@
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(
-      90deg,
-      rgba(5, 5, 5, 0.8) 0%,
+    linear-gradient(90deg,
+      rgba(5, 5, 5, 0.82) 0%,
       rgba(5, 5, 5, 0.56) 36%,
       rgba(5, 5, 5, 0.14) 64%,
-      transparent 100%
-    ),
-    linear-gradient(
-      180deg,
-      rgba(5, 5, 5, 0.48) 0%,
+      transparent 100%),
+    linear-gradient(180deg,
+      rgba(5, 5, 5, 0.5) 0%,
       transparent 24%,
-      transparent 72%,
-      rgba(5, 5, 5, 0.72) 100%
-    );
+      transparent 54%,
+      rgba(5, 5, 5, 0.35) 72%,
+      rgba(5, 5, 5, 0.78) 87%,
+      var(--background) 100%);
 }
 
 .heroContainer {
@@ -105,14 +102,13 @@
   }
 
   .heroOverlay {
-    background: linear-gradient(
-      180deg,
-      rgba(5, 5, 5, 0.45) 0%,
-      transparent 22%,
-      rgba(5, 5, 5, 0.35) 44%,
-      rgba(5, 5, 5, 0.88) 75%,
-      var(--background) 100%
-    );
+    background: linear-gradient(180deg,
+        rgba(5, 5, 5, 0.45) 0%,
+        transparent 22%,
+        rgba(5, 5, 5, 0.28) 42%,
+        rgba(5, 5, 5, 0.76) 68%,
+        rgba(5, 5, 5, 0.95) 88%,
+        var(--background) 100%);
   }
 
   .heroContainer {
@@ -193,7 +189,10 @@
   }
 
   .heroOverlay {
-    background: rgba(5, 5, 5, 0.62);
+    background: linear-gradient(180deg,
+        rgba(5, 5, 5, 0.45) 0%,
+        rgba(5, 5, 5, 0.6) 62%,
+        var(--background) 100%);
   }
 
   .heroContainer {
@@ -219,5 +218,216 @@
   .heroButton {
     width: auto;
     max-width: none;
+  }
+}
+
+/* Packages Section */
+.packages {
+  position: relative;
+  width: 100%;
+  margin-top: -2px;
+  background:
+    radial-gradient(ellipse 65% 260px at 50% 0%,
+      rgba(11, 168, 210, 0.08) 0%,
+      transparent 75%),
+    var(--background);
+}
+
+.packagesContainer {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 72px 24px 96px;
+}
+
+.packagesHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 44px;
+}
+
+.packagesHeadingGroup {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.packagesEyebrow {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+.packagesTitle {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.packagesTitleAccent {
+  color: var(--primary);
+}
+
+.packagesDescription {
+  font-size: clamp(0.96rem, 1.3vw, 1.05rem);
+  line-height: 1.7;
+  color: var(--secondary);
+}
+
+.packagesHeaderButton {
+  flex-shrink: 0;
+}
+
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+@media (max-width: 1024px) {
+  .packagesContainer {
+    padding: 64px 24px 80px;
+  }
+
+  .packagesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .packagesHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+
+  .packagesHeadingGroup {
+    align-items: center;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .packagesContainer {
+    padding: 52px 16px 64px;
+  }
+
+  .packagesGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .packagesContainer {
+    padding: 44px 16px 56px;
+  }
+
+  .packagesHeaderButton {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* Vehicles Section */
+.vehicles {
+  position: relative;
+  width: 100%;
+  background-color: var(--background);
+}
+
+.vehiclesContainer {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 88px 24px 96px;
+}
+
+.vehiclesHeader {
+  max-width: 640px;
+  margin: 0 auto 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.vehiclesEyebrow {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+.vehiclesTitle {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.vehiclesTitleAccent {
+  color: var(--primary);
+}
+
+.vehiclesDescription {
+  font-size: clamp(0.96rem, 1.3vw, 1.05rem);
+  line-height: 1.7;
+  color: var(--secondary);
+}
+
+.vehiclesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+@media (max-width: 1024px) {
+  .vehiclesContainer {
+    padding: 72px 24px 80px;
+  }
+
+  .vehiclesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vehiclesContainer {
+    padding: 60px 16px 64px;
+  }
+
+  .vehiclesHeader {
+    margin-bottom: 32px;
+  }
+
+  .vehiclesGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vehiclesContainer {
+    padding: 52px 16px 56px;
   }
 }
