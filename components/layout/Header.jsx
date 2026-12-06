@@ -8,7 +8,6 @@ import styles from "./header.module.css";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Destinations", href: "/destinations" },
   { label: "Packages", href: "/packages" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -133,9 +132,8 @@ export default function Header() {
 
   return (
     <header
-      className={`${styles.header} ${isScrolled ? styles.headerScrolled : ""} ${
-        isMenuOpen ? styles.headerMenuOpen : ""
-      }`}
+      className={`${styles.header} ${isScrolled ? styles.headerScrolled : ""} ${isMenuOpen ? styles.headerMenuOpen : ""
+        }`}
     >
       <div className={styles.container}>
         <Link

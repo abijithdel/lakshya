@@ -1,0 +1,301 @@
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Page Hero Banner */
+.heroBanner {
+  position: relative;
+  width: 100%;
+  padding: 140px 0 64px;
+  background:
+    radial-gradient(
+      ellipse 70% 280px at 50% 0%,
+      rgba(11, 168, 210, 0.14) 0%,
+      transparent 75%
+    ),
+    var(--background);
+}
+
+.heroHeader {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.eyebrow {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+.title {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.titleAccent {
+  color: var(--primary);
+}
+
+.subtitle {
+  font-size: clamp(0.98rem, 1.35vw, 1.08rem);
+  line-height: 1.72;
+  color: var(--secondary);
+  max-width: 56ch;
+}
+
+/* Catalog & Filters */
+.catalogSection {
+  width: 100%;
+  padding: 12px 0 88px;
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 36px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(73, 69, 68, 0.55);
+}
+
+.filterTabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filterTab {
+  padding: 9px 18px;
+  border-radius: 9999px;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  color: var(--secondary);
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.filterTab:hover {
+  border-color: rgba(11, 168, 210, 0.55);
+  color: var(--foreground);
+  transform: translateY(-1px);
+}
+
+.filterTab:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.filterTabActive {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--background);
+}
+
+.filterTabActive:hover {
+  background-color: #20bce6;
+  border-color: #20bce6;
+  color: var(--background);
+}
+
+.resultCount {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.resultCount span {
+  color: var(--foreground);
+  font-weight: 700;
+}
+
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* Custom Trip Banner */
+.ctaSection {
+  width: 100%;
+  padding: 0 0 96px;
+}
+
+.ctaCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 40px 44px;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(11, 168, 210, 0.16) 0%,
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(36, 35, 35, 0.88) 0%,
+      rgba(16, 16, 16, 0.96) 100%
+    );
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+}
+
+.ctaContent {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ctaEyebrow {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+.ctaTitle {
+  font-family: var(--font-header), var(--font-roboto), sans-serif;
+  font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.18;
+  color: var(--foreground);
+}
+
+.ctaDescription {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--secondary);
+}
+
+.ctaButton {
+  flex-shrink: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .heroBanner {
+    padding: 124px 0 52px;
+  }
+
+  .packagesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .ctaCard {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 900px) {
+  .filterBar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .filterTabs {
+    justify-content: center;
+  }
+
+  .ctaCard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .ctaContent {
+    align-items: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .heroBanner {
+    padding: 108px 0 40px;
+  }
+
+  .catalogSection {
+    padding: 8px 0 64px;
+  }
+
+  .packagesGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ctaSection {
+    padding: 0 0 64px;
+  }
+
+  .ctaCard {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroBanner {
+    padding: 96px 0 36px;
+  }
+
+  .filterTab {
+    padding: 8px 14px;
+    font-size: 0.84rem;
+  }
+
+  .ctaButton {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filterTab {
+    transition: none;
+  }
+
+  .filterTab:hover {
+    transform: none;
+  }
+}
