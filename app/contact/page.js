@@ -1,18 +1,26 @@
 import ContactForm from "@/components/contact/ContactForm";
+import { createPageMetadata } from "@/lib/seo";
 import styles from "./page.module.css";
 
-export const metadata = {
-  title: "Contact Us | Lakshya Travels",
+export const metadata = createPageMetadata({
+  title: "Contact Us",
   description:
-    "Contact Lakshya Travels in Kozhikode, Kerala for tour packages, luxury coach bookings, and custom group itineraries.",
-};
+    "Contact Lakshya Travels in Thrissur, Kerala for tour packages, 7 to 49-seater AC vehicle & coach bookings, and custom family, college, or corporate itineraries.",
+  path: "/contact",
+  keywords: [
+    "Contact Lakshya Travels",
+    "book tourist bus Thrissur",
+    "Kerala trip enquiry Thrissur",
+    "Lakshya Travels phone WhatsApp",
+  ],
+});
 
 const CONTACT_ITEMS = [
   {
     id: "office",
-    label: "Kozhikode Office",
-    value: "Kozhikode, Kerala, India",
-    note: "Serving Malabar, Kerala & All-India departures",
+    label: "Thrissur Office",
+    value: "Thrissur, Kerala, India",
+    note: "Kerala & All-India departures",
     href: null,
     icon: (
       <svg
@@ -34,9 +42,9 @@ const CONTACT_ITEMS = [
   {
     id: "phone",
     label: "Phone & WhatsApp",
-    value: "+91 98470 00000",
+    value: "+91 8156 811 099, 8921 723 433",
     note: "Call or message for quick trip quotes",
-    href: "tel:+919847000000",
+    href: "tel:+918156811099",
     icon: (
       <svg
         width="20"
@@ -56,9 +64,9 @@ const CONTACT_ITEMS = [
   {
     id: "email",
     label: "Email Us",
-    value: "info@lakshyatravels.com",
+    value: "lakshyaholidayss@gmail.com",
     note: "Replies within a few hours",
-    href: "mailto:info@lakshyatravels.com",
+    href: "mailto:lakshyaholidayss@gmail.com",
     icon: (
       <svg
         width="20"
@@ -76,29 +84,6 @@ const CONTACT_ITEMS = [
       </svg>
     ),
   },
-  {
-    id: "hours",
-    label: "Working Hours",
-    value: "Mon – Sun · 8:00 AM – 9:00 PM",
-    note: "24/7 support during active tours",
-    href: null,
-    icon: (
-      <svg
-        width="20"
-        height="20"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <circle cx="12" cy="12" r="10" />
-        <polyline points="12 6 12 12 16 14" />
-      </svg>
-    ),
-  },
 ];
 
 export default function ContactPage() {
@@ -113,7 +98,7 @@ export default function ContactPage() {
               <span className={styles.titleAccent}>Journey</span>
             </h1>
             <p className={styles.subtitle}>
-              Reach out to Lakshya Travels in Kozhikode, Kerala for tour
+              Reach out to Lakshya Travels in Thrissur, Kerala for tour
               packages, luxury coach bookings, and custom group itineraries.
             </p>
           </div>
@@ -125,7 +110,7 @@ export default function ContactPage() {
           <div className={styles.contactGrid}>
             <div className={styles.infoColumn}>
               <div className={styles.infoIntroCard}>
-                <h2 className={styles.infoTitle}>Talk to Our Kozhikode Team</h2>
+                <h2 className={styles.infoTitle}>Talk to Our Thrissur Team</h2>
                 <p className={styles.infoDescription}>
                   Whether you are planning a family holiday in Munnar, a
                   backwater retreat in Alleppey, or a group tour across India,

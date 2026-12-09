@@ -1,18 +1,26 @@
 import Image from "next/image";
 import Button from "@/components/common/Button";
+import { createPageMetadata } from "@/lib/seo";
 import styles from "./page.module.css";
 
-export const metadata = {
-  title: "About Us | Lakshya Travels",
+export const metadata = createPageMetadata({
+  title: "About Us",
   description:
-    "Learn about Lakshya Travels in Kozhikode, Kerala—our story, luxury coach fleet, and commitment to safe, memorable journeys across India.",
-};
+    "Learn about Lakshya Travels in Thrissur, Kerala—our story, modern AC luxury coach & tempo traveller fleet, experienced drivers, and commitment to safe journeys across India.",
+  path: "/about",
+  keywords: [
+    "About Lakshya Travels",
+    "Thrissur tour operator",
+    "Kerala tourist coach fleet",
+    "reliable travel agency Thrissur",
+  ],
+});
 
 const HIGHLIGHTS = [
   {
-    value: "Kozhikode",
+    value: "Thrissur",
     label: "Kerala Home Base",
-    note: "Convenient departures across Malabar and Kerala",
+    note: "Convenient departures across Thrissur and Kerala",
   },
   {
     value: "AC Fleet",
@@ -58,7 +66,7 @@ const CORE_VALUES = [
     id: "local-expertise",
     title: "Rooted in Kerala Hospitality",
     description:
-      "Based in Kozhikode, we know the scenic stops, best seasonal routes, and trusted stays across Munnar, Wayanad, Alleppey, and South India.",
+      "Based in Thrissur, we know the scenic stops, best seasonal routes, and trusted stays across Munnar, Wayanad, Alleppey, and South India.",
     icon: (
       <svg
         width="22"
@@ -112,7 +120,7 @@ export default function AboutPage() {
               <span className={styles.titleAccent}>Our Lakshya</span>
             </h1>
             <p className={styles.subtitle}>
-              Based in Kozhikode, Kerala, we bring people together through safe,
+              Based in Thrissur, Kerala, we bring people together through safe,
               comfortable, and thoughtfully planned travel experiences across
               God&apos;s Own Country and India.
             </p>
@@ -137,12 +145,12 @@ export default function AboutPage() {
               <span className={styles.sectionEyebrow}>Who We Are</span>
               <h2 id="our-story-title" className={styles.storyTitle}>
                 Driven by Care &amp; Reliability from{" "}
-                <span className={styles.titleAccent}>Kozhikode</span>
+                <span className={styles.titleAccent}>Thrissur</span>
               </h2>
               <p className={styles.storyText}>
                 At Lakshya Travels, every trip begins with one clear goal—making
                 travel effortless and memorable for every guest on board.
-                Operating out of Kozhikode, Kerala, we serve families, college
+                Operating out of Thrissur, Kerala, we serve families, college
                 groups, corporate teams, and pilgrims with modern AC coaches and
                 curated tour packages.
               </p>
@@ -203,7 +211,7 @@ export default function AboutPage() {
             <div className={styles.ctaContent}>
               <span className={styles.sectionEyebrow}>Start Travelling</span>
               <h2 id="about-cta-title" className={styles.ctaTitle}>
-                Ready to Plan Your Next Trip from Kozhikode?
+                Ready to Plan Your Next Trip from Thrissur?
               </h2>
               <p className={styles.ctaDescription}>
                 Browse our popular packages or speak directly with our team for

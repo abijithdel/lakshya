@@ -4,10 +4,10 @@ import styles from "@/app/page.module.css";
 
 const WHY_POINTS = [
   {
-    id: "kozhikode-hub",
-    title: "Kozhikode, Kerala Hub",
+    id: "thrissur-hub",
+    title: "Thrissur, Kerala Hub",
     description:
-      "Local expertise across Malabar, Wayanad, Munnar, Alleppey, and all-India routes.",
+      "Local expertise across Thrissur, Wayanad, Munnar, Alleppey, and all-India routes.",
   },
   {
     id: "spotless-fleet",
@@ -25,7 +25,7 @@ const WHY_POINTS = [
     id: "honest-pricing",
     title: "Transparent Pricing & 24/7 Support",
     description:
-      "Honest quotes with zero hidden fees from booking in Kozhikode to return.",
+      "Honest quotes with zero hidden fees from booking in Thrissur to return.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function WhyChooseUs() {
           <div className={styles.whyMediaCard}>
             <Image
               src="/hero.jpeg"
-              alt="Lakshya Travels luxury coach based in Kozhikode, Kerala"
+              alt="Lakshya Travels luxury coach based in Thrissur, Kerala"
               fill
               sizes="(max-width: 960px) 100vw, 50vw"
               className={styles.whyImage}
@@ -70,10 +70,10 @@ export default function WhyChooseUs() {
             <span className={styles.whyEyebrow}>Why Choose Us</span>
             <h2 id="why-choose-title" className={styles.whyTitle}>
               Your Trusted Travel Partner in{" "}
-              <span className={styles.whyTitleAccent}>Kozhikode</span>
+              <span className={styles.whyTitleAccent}>Thrissur</span>
             </h2>
             <p className={styles.whyDescription}>
-              Based in Kozhikode, Kerala, Lakshya Travels delivers safe,
+              Based in Thrissur, Kerala, Lakshya Travels delivers safe,
               comfortable, and memorable journeys with modern coaches and
               reliable local hospitality across South and All India.
             </p>

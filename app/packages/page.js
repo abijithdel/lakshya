@@ -1,12 +1,27 @@
 import Button from "@/components/common/Button";
 import PackagesCatalog from "@/components/packages/PackagesCatalog";
+import { createPageMetadata } from "@/lib/seo";
 import styles from "./page.module.css";
 
-export const metadata = {
-  title: "Tour Packages | Lakshya Travels",
+export const metadata = createPageMetadata({
+  title: "Tour Packages",
   description:
-    "Explore curated Kerala and All-India tour packages starting from Kozhikode with Lakshya Travels.",
-};
+    "Explore Kerala & South India tour packages from Thrissur with Lakshya Travels—Cultural Heritage, Elegant Beauty, Floating Heaven, honeymoon tours, and family holidays.",
+  path: "/packages",
+  keywords: [
+    "Explore Kerala tour packages",
+    "Kerala honeymoon packages",
+    "Kerala family tour packages",
+    "Munnar Alleppey Thekkady package",
+    "Thrissur tour operator packages",
+  ],
+  image: {
+    url: "/packages/cultural-heritage.jpg",
+    width: 1240,
+    height: 600,
+    alt: "Kerala backwaters and tour packages by Lakshya Travels",
+  },
+});
 
 export default function PackagesPage() {
   return (
@@ -22,7 +37,7 @@ export default function PackagesPage() {
             <p className={styles.subtitle}>
               Discover handcrafted holidays across Kerala&apos;s misty hills,
               tranquil backwaters, and iconic destinations across India—departing
-              from Kozhikode in comfort.
+              from Thrissur in comfort.
             </p>
           </div>
         </div>
@@ -40,7 +55,7 @@ export default function PackagesPage() {
               </h2>
               <p className={styles.ctaDescription}>
                 Tell us your dates, group size, and dream destinations—our
-                Kozhikode team will craft a custom itinerary with the right
+                Thrissur team will craft a custom itinerary with the right
                 coach and stays.
               </p>
             </div>

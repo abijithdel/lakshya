@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import styles from "./whatsappbutton.module.css";
 
-const DEFAULT_WHATSAPP_NUMBER = "919847000000";
+const DEFAULT_WHATSAPP_NUMBER = "918156811099";
 const DEFAULT_MESSAGE =
   "Hi Lakshya Travels, I would like to enquire about a travel package.";
 
@@ -12,7 +12,7 @@ const DEFAULT_MESSAGE =
  * tactile click burst animation, and direct WhatsApp redirect.
  *
  * @param {object} props
- * @param {string} [props.phoneNumber="919847000000"] - Digits-only phone number with country code.
+ * @param {string} [props.phoneNumber="8156811099"] - Digits-only phone number with country code.
  * @param {string} [props.message] - Pre-filled WhatsApp message text.
  * @param {string} [props.label="Chat on WhatsApp"] - Hover tooltip and accessible label text.
  */

@@ -12,7 +12,7 @@ const MAIN_LINKS = [
 const SOCIAL_LINKS = [
   {
     name: "Instagram",
-    href: "https://instagram.com",
+    href: "https://www.instagram.com/lakshya_holidays_",
     icon: (
       <svg
         width="18"
@@ -32,47 +32,8 @@ const SOCIAL_LINKS = [
     ),
   },
   {
-    name: "Facebook",
-    href: "https://facebook.com",
-    icon: (
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-      </svg>
-    ),
-  },
-  {
-    name: "YouTube",
-    href: "https://youtube.com",
-    icon: (
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
-        <path d="m10 15 5-3-5-3v6Z" />
-      </svg>
-    ),
-  },
-  {
     name: "WhatsApp",
-    href: "https://wa.me/919847000000",
+    href: "https://wa.me/:8156811099",
     icon: (
       <svg
         width="18"
@@ -109,7 +70,7 @@ export default function Footer() {
 
             <p className={styles.tagline}>
               Your Journey, Our Lakshya. Curated Kerala and All-India travel
-              packages and luxury AC coach rentals departing from Kozhikode.
+              packages and luxury AC coach rentals departing from Thrissur.
             </p>
 
             <div className={styles.socialSection}>
@@ -166,7 +127,7 @@ export default function Footer() {
                 <div className={styles.contactBody}>
                   <span className={styles.contactLabel}>Address</span>
                   <span className={styles.contactValue}>
-                    Kozhikode, Kerala, India
+                    Thrissur, Kerala, India
                   </span>
                 </div>
               </li>
@@ -188,8 +149,8 @@ export default function Footer() {
                 </span>
                 <div className={styles.contactBody}>
                   <span className={styles.contactLabel}>Phone</span>
-                  <a href="tel:+919847000000" className={styles.contactLink}>
-                    +91 98470 00000
+                  <a href="tel:+918156811099" className={styles.contactLink}>
+                    +91 8156811099, 8921723433
                   </a>
                 </div>
               </li>
@@ -213,10 +174,10 @@ export default function Footer() {
                 <div className={styles.contactBody}>
                   <span className={styles.contactLabel}>Email</span>
                   <a
-                    href="mailto:info@lakshyatravels.com"
+                    href="mailto:lakshyaholidayss@gmail.com"
                     className={styles.contactLink}
                   >
-                    info@lakshyatravels.com
+                    lakshyaholidayss@gmail.com
                   </a>
                 </div>
               </li>
@@ -228,7 +189,7 @@ export default function Footer() {
           <p className={styles.copyright}>
             &copy; 2026 Lakshya Travels. All rights reserved.
           </p>
-          <p className={styles.locationNote}>Kozhikode, Kerala</p>
+          <p className={styles.locationNote}>Thrissur, Kerala</p>
         </div>
       </div>
     </footer>

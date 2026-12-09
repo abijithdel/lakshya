@@ -2,62 +2,47 @@ import Button from "@/components/common/Button";
 import PackageCard from "@/components/common/PackageCard";
 import styles from "@/app/page.module.css";
 
-const PACKAGE_IMAGE =
-  "https://internationalyouthclub.org/wp-content/uploads/2025/07/3-Night-4-Days-Kerala-Tour.jpg";
-
 const TRAVEL_PACKAGES = [
   {
-    id: "munnar-misty-escape",
-    title: "Munnar Misty Hills Escape",
-    price: 8999,
-    priceUnit: "/ person",
-    badge: "3D / 2N",
-    image: PACKAGE_IMAGE,
-    href: "/contact",
-  },
-  {
-    id: "alleppey-backwater-bliss",
-    title: "Alleppey Backwater Bliss",
-    price: 7499,
-    priceUnit: "/ person",
-    badge: "2D / 1N",
-    image: PACKAGE_IMAGE,
-    href: "/contact",
-  },
-  {
-    id: "wayanad-rainforest-retreat",
-    title: "Wayanad Rainforest Retreat",
-    price: 9499,
-    priceUnit: "/ person",
-    badge: "3D / 2N",
-    image: PACKAGE_IMAGE,
-    href: "/contact",
-  },
-  {
-    id: "kochi-munnar-thekkady",
-    title: "Kochi, Munnar & Thekkady",
-    price: 15999,
-    priceUnit: "/ person",
+    id: "cultural-heritage",
+    title: "Cultural Heritage",
     badge: "5D / 4N",
-    image: PACKAGE_IMAGE,
+    image: "/packages/cultural-heritage.jpg",
     href: "/contact",
   },
   {
-    id: "kovalam-kanyakumari",
-    title: "Kovalam & Kanyakumari Coast",
-    price: 11999,
-    priceUnit: "/ person",
-    badge: "4D / 3N",
-    image: PACKAGE_IMAGE,
+    id: "elegant-beauty",
+    title: "Elegant Beauty",
+    badge: "8D / 7N",
+    image: "/packages/elegant-beauty.jpg",
     href: "/contact",
   },
   {
-    id: "complete-kerala-grand",
-    title: "Complete Kerala Grand Tour",
-    price: 19999,
-    priceUnit: "/ person",
+    id: "enchanting-beauty",
+    title: "Enchanting Beauty",
+    badge: "7D / 6N",
+    image: "/packages/enchanting-beauty.jpg",
+    href: "/contact",
+  },
+  {
+    id: "floating-heaven",
+    title: "Floating Heaven",
     badge: "6D / 5N",
-    image: PACKAGE_IMAGE,
+    image: "/packages/floating-heaven.jpg",
+    href: "/contact",
+  },
+  {
+    id: "glory-of-green-lush",
+    title: "Glory of Green Lush",
+    badge: "6D / 5N",
+    image: "/packages/glory-of-green-lush.jpg",
+    href: "/contact",
+  },
+  {
+    id: "ravishing-kerala",
+    title: "Ravishing Kerala",
+    badge: "5D / 4N",
+    image: "/packages/ravishing-kerala.jpg",
     href: "/contact",
   },
 ];
@@ -96,8 +81,6 @@ export default function Package() {
               image={pkg.image}
               alt={pkg.title}
               title={pkg.title}
-              price={pkg.price}
-              priceUnit={pkg.priceUnit}
               badge={pkg.badge}
               buttonText="Book Now"
               href={pkg.href}

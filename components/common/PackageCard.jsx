@@ -1,23 +1,14 @@
+import Image from "next/image";
 import Button from "@/components/common/Button";
 import styles from "./packagecard.module.css";
 
-function formatPrice(price) {
-    if (typeof price === "number" && Number.isFinite(price)) {
-        return `₹${price.toLocaleString("en-IN")}`;
-    }
-    return price;
-}
-
 /**
- * Reusable travel package card displaying image, title, price, and action button.
+ * Reusable travel package card displaying image, title, badge, and action button.
  *
  * @param {object} props
  * @param {string} [props.image] - Image path or URL for the package cover.
  * @param {string} [props.alt] - Accessible alt text for the cover image.
  * @param {string} props.title - Package title.
- * @param {string | number} props.price - Formatted price string or numeric amount.
- * @param {string} [props.priceLabel="Starting from"] - Small label above the price.
- * @param {string} [props.priceUnit] - Optional suffix next to the price (e.g. "/ person").
  * @param {string} [props.badge] - Optional tag rendered over the cover image (e.g. "3D / 2N").
  * @param {string} [props.buttonText="View Package"] - CTA button text.
  * @param {string | object} [props.href] - Destination route or URL for the CTA button.
@@ -29,9 +20,6 @@ export default function PackageCard({
     image,
     alt,
     title,
-    price,
-    priceLabel = "Starting from",
-    priceUnit,
     badge,
     buttonText = "View Package",
     href = "/contact",
@@ -39,16 +27,17 @@ export default function PackageCard({
     onButtonClick,
     className = "",
 }) {
-    const formattedPrice = formatPrice(price);
     const resolvedHref = onButtonClick && href === "/contact" ? undefined : href;
 
     return (
         <article className={`${styles.card} ${className}`.trim()}>
             <div className={styles.media}>
                 {image ? (
-                    <img
+                    <Image
                         src={image}
                         alt={alt || title || "Travel package"}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         loading="lazy"
                         className={styles.image}
                     />
@@ -65,20 +54,13 @@ export default function PackageCard({
                 <h3 className={styles.title}>{title}</h3>
 
                 <div className={styles.footer}>
-                    <div className={styles.priceGroup}>
-                        {priceLabel && <span className={styles.priceLabel}>{priceLabel}</span>}
-                        <div className={styles.priceRow}>
-                            <span className={styles.price}>{formattedPrice}</span>
-                            {priceUnit && <span className={styles.priceUnit}>{priceUnit}</span>}
-                        </div>
-                    </div>
-
                     <Button
                         href={resolvedHref}
                         external={external}
                         onClick={onButtonClick}
                         variant="primary"
                         size="md"
+                        fullWidth
                         className={styles.actionButton}
                     >
                         {buttonText}

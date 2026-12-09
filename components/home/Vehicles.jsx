@@ -1,32 +1,53 @@
 import VehiclesCard from "@/components/common/VehiclesCard";
 import styles from "@/app/page.module.css";
 
-const VEHICLE_IMAGE =
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd2KosIUtwXamr7j8LqJb_g7_STHaiK9E7uJQDdBl8eA&s=10";
-
 const FLEET_VEHICLES = [
   {
-    id: "luxury-tourist-coach",
+    id: "toyota-innova-7-seater",
+    name: "Toyota Innova",
+    seats: 7,
+    badge: "AC Family MPV",
+    image: "/7seaterinnova.jpeg",
+    href: "/contact",
+  },
+  {
+    id: "tempo-traveller-12-seater",
+    name: "Force Tempo Traveller",
+    seats: 12,
+    badge: "AC Pushback",
+    image: "/12seatertraveler.jpeg",
+    href: "/contact",
+  },
+  {
+    id: "tempo-traveller-14-seater",
+    name: "Executive Tempo Traveller",
+    seats: 14,
+    badge: "AC Pushback",
+    image: "/14seatertraveler.jpeg",
+    href: "/contact",
+  },
+  {
+    id: "tempo-traveller-17-seater",
+    name: "Luxury Tempo Traveller",
+    seats: 17,
+    badge: "AC Comfort",
+    image: "/17seatertraveler.jpeg",
+    href: "/contact",
+  },
+  {
+    id: "executive-mini-coach-26",
+    name: "Tata Marcopolo Mini Coach",
+    seats: 26,
+    badge: "AC Mini Coach",
+    image: "/26seaterbus.jpeg",
+    href: "/contact",
+  },
+  {
+    id: "luxury-tourist-coach-49",
     name: "Lakshya Luxury Coach",
     seats: 49,
     badge: "AC Pushback",
-    image: VEHICLE_IMAGE,
-    href: "/contact",
-  },
-  {
-    id: "executive-mini-coach",
-    name: "Executive Mini Coach",
-    seats: 26,
-    badge: "AC Comfort",
-    image: VEHICLE_IMAGE,
-    href: "/contact",
-  },
-  {
-    id: "premium-tempo-traveller",
-    name: "Premium Tempo Traveller",
-    seats: 17,
-    badge: "Group Tour",
-    image: VEHICLE_IMAGE,
+    image: "/49seaterbus.jpeg",
     href: "/contact",
   },
 ];
@@ -47,8 +68,8 @@ export default function Vehicles() {
             Every Group
           </h2>
           <p className={styles.vehiclesDescription}>
-            Well-maintained coaches and travellers equipped for safe, smooth,
-            and memorable journeys across Kerala and India.
+            Well-maintained MPVs, tempo travellers, and luxury coaches equipped
+            for safe, smooth, and memorable journeys across Kerala and India.
           </p>
         </div>
 

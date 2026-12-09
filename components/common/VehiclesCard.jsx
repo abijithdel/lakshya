@@ -1,5 +1,6 @@
 import Button from "@/components/common/Button";
 import styles from "./vehiclescard.module.css";
+import Image from "next/image";
 
 function formatSeats(seats) {
   if (typeof seats === "number" && Number.isFinite(seats)) {
@@ -66,9 +67,12 @@ export default function VehiclesCard({
     <article className={`${styles.card} ${className}`.trim()}>
       <div className={styles.media}>
         {image ? (
-          <img
+          <Image
             src={image}
             alt={alt || vehicleName}
+            width={1200}
+            height={900}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             loading="lazy"
             className={styles.image}
           />
