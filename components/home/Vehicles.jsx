@@ -28,7 +28,7 @@ const FLEET_VEHICLES = [
   },
   {
     id: "tempo-traveller-17-seater",
-    name: "Luxury Tempo Traveller",
+    name: "Tempo Traveller",
     seats: 17,
     badge: "AC Comfort",
     image: "/17seatertraveler.jpeg",
@@ -44,7 +44,7 @@ const FLEET_VEHICLES = [
   },
   {
     id: "luxury-tourist-coach-49",
-    name: "Lakshya Luxury Coach",
+    name: "Zedastra BS6",
     seats: 49,
     badge: "AC Pushback",
     image: "/49seaterbus.jpeg",
